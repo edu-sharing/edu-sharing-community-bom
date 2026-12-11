@@ -43,6 +43,7 @@
     <bom.services-rendering.version>${project.version}</bom.services-rendering.version>
     <bom.services-rendering2.version>${project.version.base}</bom.services-rendering2.version>
     <bom.services-connector.version>${project.version}</bom.services-connector.version>
+    <bom.services-connector2.version>${project.version.base}</bom.services-connector2.version>
 
   </properties>
 
@@ -138,6 +139,14 @@
         <type>pom</type>
         <scope>import</scope>
       </dependency>
+
+      <dependency>
+        <groupId>${project.groupId}</groupId>
+        <artifactId>edu_sharing-community-services-connector2</artifactId>
+        <version>${bom.services-connector2.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
     </dependencies>
 
   </dependencyManagement>
@@ -168,6 +177,7 @@
         <bom.services-rendering.version>${project.version}</bom.services-rendering.version>
         <bom.services-rendering2.version>${project.version.base}</bom.services-rendering2.version>
         <bom.services-connector.version>${project.version}</bom.services-connector.version>
+        <bom.services-connector2.version>${project.version.base}</bom.services-connector2.version>
       </properties>
     </profile>
 
